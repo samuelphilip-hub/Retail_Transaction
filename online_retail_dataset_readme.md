@@ -1,6 +1,6 @@
 # 🛒 Online Retail Dataset & Data Cleaning Pipeline
 
-Welcome to the repository for the **Online Retail Dataset**. This repository contains both the untouched raw historical transaction data and a cleaned, analysis-ready version prepared for database design and exploratory data analysis (EDA).
+Welcome to the repository for the **Online Retail Dataset**. This repository contains both the untouched raw historical transaction data and a preprocessed, analysis-ready version prepared for database design and exploratory data analysis (EDA).
 
 ---
 
@@ -9,7 +9,7 @@ Welcome to the repository for the **Online Retail Dataset**. This repository con
 ```text
 ├── data/
 │   ├── raw/                  # Untouched historical CSV data
-│   └── cleaned/              # Processed dataset after anomaly handling
+│   └── preprocessed/              # Processed dataset after anomaly handling
 ├── notebooks/
 │   └── main.ipynb            # Python notebook for data inspection & cleaning
 └── README.md
@@ -42,13 +42,13 @@ All available historical transaction data is consolidated into a single CSV file
 * **Status:** Untouched / Original state.
 * Contains all original historical records without any filtering, imputation, or formatting adjustments.
 
-### 2. Cleaned Data (`data/cleaned/`)
+### 2. preprocessed Data (`data/preprocessed/`)
 * **Status:** Processed & Validated.
 * Prepared through a rigorous data inspection and cleaning pipeline before database ingestion.
 
 ---
 
-## 🔍 Fase 0: Analisis Data & Anomali (Data Analysis & Anomaly Handling)
+## 🔍Analisis Data & Anomali (Data Analysis & Anomaly Handling)
 
 Sebelum mendesain database, tim memeriksa data mentah menggunakan Python (`main.ipynb`). Pemeriksaan menemukan **20 jenis anomali**. Tiap anomali ditangani menurut solusi penanganan yang dianggap oleh tim paling sesuai. Pembersihan akhirnya mengurangi data sebanyak **40.302 baris**.
 
@@ -76,4 +76,4 @@ Sebelum mendesain database, tim memeriksa data mentah menggunakan Python (`main.
 2. **Explore the cleaning process:**
    Open `notebooks/main.ipynb` using Jupyter Notebook or VS Code to review the step-by-step anomaly detection and cleaning scripts.
 3. **Load the data:**
-   Use the cleaned CSV file in `data/cleaned/` for downstream database modeling, SQL queries, or business intelligence dashboards.
+   Use the preprocessed CSV file in `data/preprocessed/` for downstream database modeling, SQL queries, or business intelligence dashboards.
